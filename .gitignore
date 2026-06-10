@@ -8,6 +8,7 @@ license.txt
 readme.html
 wp-config.php
 local-xdebuginfo.php
+.htaccess
 
 # wp-content
 wp-content/uploads/
