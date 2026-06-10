@@ -50,17 +50,19 @@ Landing page conceitual para clínica de saúde, desenvolvida como projeto de po
 
 Apenas o tema filho é versionado — plugins e tema pai são instalados via painel.
 
+```
 wp-content/
 └── themes/
-└── astra-child/
-├── style.css
-├── functions.php
-└── assets/
-├── css/
-└── js/
+    └── astra-child/
+        ├── style.css
+        ├── functions.php
+        └── assets/
+            ├── css/
+            └── js/
 README.md
 REQUISITOS.md
 .gitignore
+```
 
 ## 💡 Decisões técnicas
 
