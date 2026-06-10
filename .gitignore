@@ -1,0 +1,26 @@
+# WordPress core
+wp-admin/
+wp-includes/
+wp-*.php
+index.php
+xmlrpc.php
+license.txt
+readme.html
+wp-config.php
+local-xdebuginfo.php
+
+# wp-content
+wp-content/uploads/
+wp-content/plugins/
+wp-content/languages/
+wp-content/cache/
+wp-content/upgrade/
+wp-content/themes/twenty*/
+wp-content/themes/astra/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
